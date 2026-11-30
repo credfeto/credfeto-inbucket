@@ -16,7 +16,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 - Fixed typo in install script: HTTP firewall rule used port="08" instead of port="80"
 ### Changed
-- Watchtower now uses a cron schedule (WATCHTOWER_SCHEDULE, default 0 36 * * * *) instead of a poll interval, with image cleanup enabled; added example .env (issue #7)
+- Watchtower uses a WATCHTOWER_SCHEDULE cron with image cleanup; added example .env (issue #7)
 ### Deprecated
 ### Removed
 ### Deployment Changes
